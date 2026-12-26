@@ -3,6 +3,7 @@ movies = [
     {"title": "Dangal", "rating": 8.4, "year": 2016},
     {"title": "3 Idiots", "rating": 8.4, "year": 2009},
     {"title": "Coco", "rating": 8.4, "year": 2017},
+    {"title": "Jawan", "rating": 8.7, "year": 2023}
 ]
 def average_rating(items):
     total = sum(m["rating"] for m in items)
